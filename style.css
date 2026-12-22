@@ -1,0 +1,302 @@
+
+/* Shared Stylesheet (Unit 3: CSS, Box Model, IDs, Classes, Media Query) */ 
+* { 
+  box-sizing: border-box; 
+  margin: 0; 
+  padding: 0; 
+} 
+  
+body { 
+  font-family: Arial, sans-serif; 
+  line-height: 1.6; 
+  color: #1f2937; 
+  background: #f3f5f8; 
+} 
+  
+.container { 
+  width: 92%; 
+  max-width: 1050px; 
+  margin: 0 auto; 
+} 
+  
+a { 
+  color: #1a2e4c; 
+  text-decoration: none; 
+} 
+  
+/* Header & Navigation */ 
+#main-header { 
+  background: #1a2e4c; 
+  color: #fff; 
+  padding: 12px 0; 
+  border-bottom: 4px solid #c69214; 
+} 
+  
+.row { 
+  display: flex; 
+  justify-content: space-between; 
+  align-items: center; 
+  flex-wrap: wrap; 
+} 
+  
+.brand { 
+  color: #fff; 
+  font-size: 20px; 
+  font-weight: bold; 
+} 
+  
+.brand span { 
+  font-size: 13px; 
+  color: #fde68a; 
+  font-weight: normal; 
+} 
+  
+#navMenu a { 
+  color: #e2e8f0; 
+  padding: 6px 12px; 
+  border-radius: 4px; 
+  font-size: 15px; 
+} 
+  
+#navMenu a:hover { 
+  background: #26426b; 
+  color: #fff; 
+} 
+  
+.nav-toggle { 
+  display: none; 
+  background: #26426b; 
+  color: #fff; 
+  border: 1px solid #94a3b8; 
+  padding: 5px 10px; 
+  border-radius: 4px; 
+  cursor: pointer; 
+} 
+  
+/* Hero & Sections */ 
+.hero { 
+  background: #1a2e4c; 
+  color: #fff; 
+  padding: 30px 24px; 
+  border-radius: 8px; 
+  margin: 22px 0; 
+  border-left: 6px solid #c69214; 
+} 
+  
+.badge { 
+  display: inline-block; 
+  background: #26426b; 
+  color: #fde68a; 
+  padding: 3px 10px; 
+  border-radius: 15px; 
+  font-size: 12px; 
+  margin-bottom: 8px; 
+} 
+  
+.hero p { 
+  color: #e2e8f0; 
+  margin: 10px 0 16px; 
+} 
+  
+.section { 
+  margin-bottom: 28px; 
+} 
+  
+.section h2 { 
+  color: #1a2e4c; 
+  border-bottom: 2px solid #cbd5e1; 
+  padding-bottom: 5px; 
+  margin-bottom: 14px; 
+  font-size: 21px; 
+} 
+  
+/* Buttons */ 
+.btn { 
+  display: inline-block; 
+  padding: 8px 16px; 
+  border-radius: 4px; 
+  font-size: 14px; 
+  font-weight: bold; 
+  border: none; 
+  cursor: pointer; 
+  margin: 4px 6px 4px 0; 
+} 
+  
+.btn-gold { 
+  background: #c69214; 
+  color: #fff; 
+} 
+  
+.btn-dark { 
+  background: #26426b; 
+  color: #fff; 
+} 
+  
+/* Cards, Lists & Tables (Box Model) */ 
+.grid { 
+  display: flex; 
+  flex-wrap: wrap; 
+  gap: 16px; 
+} 
+  
+.card { 
+  background: #fff; 
+  border: 1px solid #dbe2ea; 
+  border-radius: 6px; 
+  padding: 16px; 
+  flex: 1 1 240px; 
+} 
+  
+.card h3 { 
+  color: #1a2e4c; 
+  margin-bottom: 8px; 
+  font-size: 17px; 
+} 
+  
+.card ul, 
+.card ol { 
+  padding-left: 18px; 
+  color: #4b5563; 
+  font-size: 14px; 
+} 
+  
+.table-wrap { 
+  overflow-x: auto; 
+  background: #fff; 
+  border: 1px solid #dbe2ea; 
+  border-radius: 6px; 
+} 
+  
+table { 
+  width: 100%; 
+  border-collapse: collapse; 
+  min-width: 480px; 
+} 
+  
+th, 
+td { 
+  padding: 10px 12px; 
+  text-align: left; 
+  border-bottom: 1px solid #e2e8f0; 
+  font-size: 14px; 
+} 
+  
+th { 
+  background: #1a2e4c; 
+  color: #fff; 
+} 
+  
+/* Gallery & Lightbox */ 
+.img-card { 
+  padding: 10px; 
+  text-align: center; 
+} 
+  
+.img-card img { 
+  width: 100%; 
+  height: 170px; 
+  object-fit: cover; 
+  border-radius: 4px; 
+  cursor: pointer; 
+  margin-bottom: 8px; 
+} 
+  
+#lightbox { 
+  display: none; 
+  position: fixed; 
+  top: 0; 
+  left: 0; 
+  width: 100%; 
+  height: 100%; 
+  background: rgba(0,0,0,0.85); 
+  justify-content: center; 
+  align-items: center; 
+} 
+  
+#lightbox img { 
+  max-width: 90%; 
+  max-height: 85%; 
+  border-radius: 6px; 
+} 
+  
+/* FAQs & Form */ 
+.faq-item { 
+  background: #fff; 
+  border: 1px solid #dbe2ea; 
+  border-radius: 6px; 
+  margin-bottom: 10px; 
+} 
+  
+.faq-q { 
+  width: 100%; 
+  text-align: left; 
+  background: #fff; 
+  border: none; 
+  padding: 12px 15px; 
+  font-weight: bold; 
+  color: #1a2e4c; 
+  cursor: pointer; 
+  display: flex; 
+  justify-content: space-between; 
+} 
+  
+.faq-a { 
+  display: none; 
+  padding: 0 15px 12px; 
+  color: #4b5563; 
+  font-size: 14px; 
+} 
+  
+.faq-item.open .faq-a { 
+  display: block; 
+} 
+  
+form label { 
+  display: block; 
+  font-weight: bold; 
+  color: #1a2e4c; 
+  font-size: 14px; 
+  margin-top: 8px; 
+} 
+  
+form input, 
+form select, 
+form textarea { 
+  width: 100%; 
+  padding: 8px; 
+  margin-top: 4px; 
+  border: 1px solid #cbd5e1; 
+  border-radius: 4px; 
+} 
+  
+#formMsg { 
+  margin-top: 10px; 
+  font-size: 14px; 
+  font-weight: bold; 
+} 
+  
+/* Footer & Responsive */ 
+#main-footer { 
+  background: #111d33; 
+  color: #cbd5e1; 
+  text-align: center; 
+  padding: 16px 0; 
+  font-size: 14px; 
+} 
+  
+@media (max-width: 768px) { 
+  .nav-toggle { 
+    display: inline-block; 
+  } 
+  #navMenu { 
+    display: none; 
+    width: 100%; 
+    margin-top: 10px; 
+  } 
+  #navMenu.show { 
+    display: block; 
+  } 
+  #navMenu a { 
+    display: block; 
+  } 
+} 

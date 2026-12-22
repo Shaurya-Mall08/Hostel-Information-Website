@@ -1,0 +1,239 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+  <meta charset="UTF-8"> 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+  <title>Hostel Information Website</title> 
+  <link rel="stylesheet" href="style.css"> 
+</head> 
+<body> 
+  
+  <header id="main-header"> 
+    <div class="container row"> 
+      <a href="#home" class="brand">Campus Hostel Portal <span>| SDG-11</span></a> 
+      <button type="button" class="nav-toggle" onclick="toggleMenu()">Menu</button> 
+      <nav id="navMenu"> 
+        <a href="#home">Home</a> 
+        <a href="#facilities">Facilities</a> 
+        <a href="#rules">Rules</a> 
+        <a href="#gallery">Gallery</a> 
+        <a href="#faqs">FAQs</a> 
+        <a href="#contact">Contact</a> 
+      </nav> 
+    </div> 
+  </header> 
+  
+  <main class="container"> 
+    <!-- Home Section --> 
+    <section id="home" class="hero"> 
+      <!-- <span class="badge">SDG-11: Sustainable Cities &amp; Communities</span>  -->
+      <h1>Hostel Accommodation Portal</h1> 
+      <p> 
+        Verified hostel facilities, room types, rules, gallery, FAQs, and office contact 
+        details in one place. 
+      </p> 
+      <a href="#facilities" class="btn btn-gold">Explore Facilities</a> 
+      <a href="#contact" class="btn btn-dark">Enquiry Form</a> 
+      <button type="button" class="btn btn-dark" onclick="roomGuide()"> 
+        Quick Room Guide 
+      </button> 
+    </section> 
+  
+    <!-- Facilities & Room Table Section --> 
+    <section id="facilities" class="section"> 
+      <h2>Hostel Facilities &amp; Rooms</h2> 
+      <div class="grid"> 
+        <div class="card"> 
+          <h3>Academic &amp; Wi-Fi</h3> 
+          <ul> 
+            <li>High-speed campus Wi-Fi</li> 
+            <li>Quiet common study lounge</li> 
+          </ul> 
+        </div> 
+        <div class="card"> 
+          <h3>Dining &amp; Safety</h3> 
+          <ul> 
+            <li>Hygienic mess &amp; RO water</li> 
+            <li>24/7 security guards &amp; CCTV</li> 
+          </ul> 
+        </div> 
+        <div class="card"> 
+          <h3>Living &amp; Medical</h3> 
+          <ul> 
+            <li>Furnished rooms &amp; laundry</li> 
+            <li>First-aid &amp; campus health tie-up</li> 
+          </ul> 
+        </div> 
+      </div><br> 
+      <div class="table-wrap"> 
+        <table> 
+          <tr> 
+            <th>Room Type</th> 
+            <th>Occupancy</th> 
+            <th>Amenities</th> 
+          </tr> 
+          <tr> 
+            <td>Single Seater</td> 
+            <td>1 Student</td> 
+            <td>Bed, Desk, Chair, Wardrobe, Wi-Fi</td> 
+          </tr> 
+          <tr> 
+            <td>Twin Sharing</td> 
+            <td>2 Students</td> 
+            <td>2 Beds, 2 Desks, 2 Wardrobes, Wi-Fi</td> 
+          </tr> 
+          <tr> 
+            <td>Triple Sharing</td> 
+            <td>3 Students</td> 
+            <td>3 Beds, 3 Desks, Cupboards, Wi-Fi</td> 
+          </tr> 
+        </table> 
+      </div> 
+    </section> 
+  
+    <!-- Rules & Timings Section --> 
+    <section id="rules" class="section"> 
+      <h2>Hostel Rules &amp; Timings</h2> 
+      <div class="grid"> 
+        <div class="card"> 
+          <h3>Daily Timings</h3> 
+          <ul> 
+            <li>Main Gate Curfew: 6:00 AM &ndash; 9:30 PM</li> 
+            <li>Breakfast: 7:30 AM &ndash; 9:00 AM</li> 
+            <li>Lunch: 12:30 PM &ndash; 2:15 PM</li> 
+            <li>Dinner: 7:45 PM &ndash; 9:15 PM</li> 
+          </ul> 
+        </div> 
+        <div class="card"> 
+          <h3>Code of Conduct</h3> 
+          <ol> 
+            <li>Carry college &amp; hostel ID card inside campus.</li> 
+            <li>Ragging and banned substances are strictly prohibited.</li> 
+            <li>Visitors allowed in lounge only (9:00 AM &ndash; 6:00 PM).</li> 
+            <li>Heavy electrical appliances are not allowed in rooms.</li> 
+          </ol> 
+        </div> 
+      </div> 
+    </section> 
+  
+    <!-- Gallery Section --> 
+    <section id="gallery" class="section"> 
+      <h2>Photo Gallery</h2> 
+      <div class="grid"> 
+        <div class="card img-card"> 
+          <img 
+            src="https://thumbs.dreamstime.com/b/boy-s-hostel-vnit-nagpur-india-179489108.jpg" 
+            alt="Hostel Main Building" 
+            onclick="openImg(this)"> 
+          <p><strong>Hostel Main Block</strong></p> 
+        </div> 
+        <div class="card img-card"> 
+          <img 
+            src="https://images.jdmagicbox.com/v2/comp/greater_noida/e5/011pxx11.xx11.230602192359.r4e5/catalogue/the-farm-castle-hostel-greater-noida-greater-noida-paying-guest-accommodations-j949y6h83w.jpg" 
+            alt="Twin Sharing Student Room" 
+            onclick="openImg(this)"> 
+          <p><strong>Twin-Sharing Room</strong></p> 
+        </div> 
+        <div class="card img-card"> 
+          <img 
+            src="https://i.pinimg.com/736x/5b/c2/c9/5bc2c98080516ab9382c46362f85f0bf.jpg" 
+            alt="Hostel Dining Hall" 
+            onclick="openImg(this)"> 
+          <p><strong>Hostel Dining Hall</strong></p> 
+        </div> 
+        <div class="card img-card"> 
+          <img 
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTET-JOeuOljdU9ahxseh6Wd0YvSiwny1EksPPwPFWxTFMgx-fUUdrbnyZG&s=10" 
+            alt="Common Study Lounge" 
+            onclick="openImg(this)"> 
+          <p><strong>Common Study Lounge</strong></p> 
+        </div> 
+      </div> 
+    </section> 
+  
+    <!-- FAQs Section --> 
+    <section id="faqs" class="section"> 
+      <h2>Frequently Asked Questions</h2> 
+      <div class="faq-item"> 
+        <button type="button" class="faq-q"> 
+          1. How do students apply for hostel rooms? <span>+</span> 
+        </button> 
+        <p class="faq-a"> 
+          Contact the Hostel Office after admission confirmation for official room 
+          allotment. 
+        </p> 
+      </div> 
+      <div class="faq-item"> 
+        <button type="button" class="faq-q"> 
+          2. What furniture is provided in each room? <span>+</span> 
+        </button> 
+        <p class="faq-a"> 
+          Each student receives a bed, study table, chair, and wardrobe. 
+        </p> 
+      </div> 
+      <div class="faq-item"> 
+        <button type="button" class="faq-q"> 
+          3. Is Wi-Fi and medical support available? <span>+</span> 
+        </button> 
+        <p class="faq-a"> 
+          Yes, campus Wi-Fi, first-aid, and campus health centre support are available. 
+        </p> 
+      </div> 
+    </section> 
+  
+    <!-- Contact & Enquiry Section --> 
+    <section id="contact" class="section"> 
+      <h2>Contact &amp; Enquiry</h2> 
+      <div class="grid"> 
+        <div class="card"> 
+          <h3>Hostel Office</h3> 
+          <p> 
+            <strong>Office:</strong> Chief Warden Block<br> 
+            <strong>Hours:</strong> Mon &ndash; Sat, 9:30 AM &ndash; 5:00 PM<br> 
+            <strong>Email:</strong> 
+              <a href="mailto:hostel.office@campus.edu">hostel.office@campus.edu</a><br> 
+            <strong>Phone:</strong> <a href="tel:+911123456789">+91-11-2345-6789</a> 
+          </p> 
+        </div> 
+        <form id="enquiryForm" class="card" onsubmit="return validateForm(event)"> 
+          <label for="name">Full Name *</label> 
+          <input type="text" id="name" placeholder="Your name"> 
+          <label for="email">Email *</label> 
+          <input type="email" id="email" placeholder="you@example.com"> 
+          <label for="phone">Phone (10 digits)</label> 
+          <input type="tel" id="phone" placeholder="9876543210"> 
+          <label for="status">Status *</label> 
+          <select id="status"> 
+            <option value="">-- Select --</option> 
+            <option>Prospective Student</option> 
+            <option>Current Resident</option> 
+            <option>Parent / Guardian</option> 
+          </select> 
+          <label for="msg">Message *</label> 
+          <textarea id="msg" rows="3" placeholder="Your query..."></textarea> 
+          <button type="submit" class="btn btn-gold">Submit Enquiry</button> 
+          <button type="button" class="btn btn-dark" onclick="clearForm()"> 
+            Clear 
+          </button> 
+          <p id="formMsg"></p> 
+        </form> 
+      </div> 
+    </section> 
+  </main> 
+  
+  <div id="lightbox" onclick="this.style.display='none'"> 
+    <img id="lightImg" src="" alt="Preview"> 
+  </div> 
+  
+  <footer id="main-footer"> 
+    <div class="container"> 
+      <p> 
+        &copy; 2026 Campus Hostel Portal &bull; Team C-12 (DCSE0152) &bull; 
+        Dr. Akansha Bansal 
+      </p> 
+    </div> 
+  </footer> 
+  
+  <script src="script.js"></script> 
+</body> 
+</html> 
